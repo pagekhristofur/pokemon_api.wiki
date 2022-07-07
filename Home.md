@@ -6,7 +6,8 @@ Functions:
 
 `get_id` : returns specific id matched pokemon, with unique error handling message
 
-
+Application:
+`https://pokemonapi-355613.wm.r.appspot.com/api/v3/pokemon`
 
 Endpoints
 
@@ -15,3 +16,4 @@ Endpoints
 [GET] `/api/v3/pokemon/<id>`
 
 http://localhost:8001/
+
