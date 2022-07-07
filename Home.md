@@ -13,7 +13,7 @@ Endpoints
 
 [GET] `/api/v3/pokemon`
 
-[GET] `/api/v3/pokemon/<id>`
+[GET] `/api/v3/pokemon/<id>` "for id: insert number 1-151"
 
 http://localhost:8001/
 
