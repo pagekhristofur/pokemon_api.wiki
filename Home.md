@@ -7,7 +7,7 @@ Functions:
 `get_id` : returns specific id matched pokemon, with unique error handling message
 
 Application:
-`https://pokemonapi-355613.wm.r.appspot.com/api/v3/pokemon`
+[https://pokemonapi-355613.wm.r.appspot.com/api/v3/pokemon](https://pokemonapi-355613.wm.r.appspot.com/api/v3/pokemon)
 
 Endpoints
 
